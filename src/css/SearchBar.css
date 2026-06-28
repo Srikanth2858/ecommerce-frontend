@@ -1,0 +1,23 @@
+.search-container{
+    display:flex;
+    justify-content:center;
+    margin:25px;
+}
+
+.search-container input{
+    width:450px;
+    padding:12px;
+    font-size:17px;
+    border:1px solid gray;
+    border-radius:5px;
+}
+
+.search-container button{
+    margin-left:10px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    cursor:pointer;
+    border-radius:5px;
+}

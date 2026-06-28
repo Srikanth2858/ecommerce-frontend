@@ -1,0 +1,148 @@
+/* Banner */
+
+.banner{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+/* Heading */
+
+.heading{
+    text-align:center;
+    margin:30px;
+    font-size:36px;
+    color:#333;
+}
+
+/* Search Bar */
+
+.search-container{
+    display:flex;
+    justify-content:center;
+    margin:25px;
+}
+
+.search-container input{
+    width:450px;
+    padding:12px;
+    font-size:17px;
+    border:1px solid gray;
+    border-radius:5px;
+}
+
+.search-container button{
+    margin-left:10px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.search-container button:hover{
+    background:#084298;
+}
+
+/* Categories */
+
+.categories{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin:25px;
+    flex-wrap:wrap;
+}
+
+.categories button{
+    background:#198754;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:25px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.categories button:hover{
+    background:#146c43;
+    transform:scale(1.05);
+}
+
+/* Products */
+
+.products{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin:40px;
+}
+
+/* Product Card */
+
+.card{
+    width:260px;
+    padding:15px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+    text-align:center;
+    transition:0.3s;
+    background:white;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card h3{
+    margin-top:10px;
+    color:#333;
+}
+
+.card p{
+    margin:8px;
+    font-size:16px;
+}
+
+.card button{
+    background:#ff9900;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.card button:hover{
+    background:#e68a00;
+}
+
+/* Footer */
+
+.footer{
+    background:#212529;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+.footer h3{
+    margin-bottom:10px;
+}
+
+.footer p{
+    font-size:15px;
+}
