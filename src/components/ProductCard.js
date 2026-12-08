@@ -1,41 +1,42 @@
-import { useContext } from "react";
-
-import { CartContext } from "../context/CartContext";
 
 import "../css/ProductCard.css";
 
-function ProductCard({ image, name, rating, price }) {
+function ProductCard({
+  image,
+  name,
+  rating,
+  price,
+  onAddToCart,
+  onViewDetails
+}) {
+  return (
+    <div className="product-card">
 
-    const { addToCart } = useContext(CartContext);
+      <div className="product-card-info">
 
-    return (
+        <img
+          src={image}
+          alt={name || "Product"}
+        />
 
-        <div className="card">
+        <h3>{name}</h3>
 
-            <img src={image} alt={name} />
+        <p>{rating}</p>
 
-            <h3>{name}</h3>
+        <strong>₹{price}</strong>
 
-            <p>{rating}</p>
+      </div>
 
-            <h2>₹{price}</h2>
+      <button onClick={onViewDetails}>
+        View Details
+      </button>
 
-            <button
-                onClick={() =>
-                    addToCart({
-                        image,
-                        name,
-                        rating,
-                        price
-                    })
-                }
-            >
-                Add to Cart
-            </button>
+      <button onClick={onAddToCart}>
+        Add to Cart
+      </button>
 
-        </div>
-
-    );
+    </div>
+  );
 }
 
 export default ProductCard;

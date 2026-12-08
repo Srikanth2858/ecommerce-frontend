@@ -1,23 +1,57 @@
-.search-container{
-    display:flex;
-    justify-content:center;
-    margin:25px;
+
+.search-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 550px;
+  height: 40px;
+  background: white;
+  border-radius: 5px;
+  overflow: hidden;
 }
 
-.search-container input{
-    width:450px;
-    padding:12px;
-    font-size:17px;
-    border:1px solid gray;
-    border-radius:5px;
+.search-container input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0 15px;
+  border: none;
+  outline: none;
+  font-size: 14px;
 }
 
-.search-container button{
-    margin-left:10px;
-    background:#0d6efd;
-    color:white;
-    border:none;
-    padding:12px 20px;
-    cursor:pointer;
-    border-radius:5px;
+.search-container button {
+  height: 100%;
+  padding: 0 20px;
+  border: none;
+  background: #2874f0;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.search-container button:hover {
+  background: #1558c0;
+}
+
+.no-products {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px 20px;
+  color: #172337;
+}
+
+@media (max-width: 550px) {
+  .search-container {
+    max-width: 100%;
+  }
+
+  .search-container input {
+    font-size: 12px;
+  }
+
+  .search-container button {
+    padding: 0 12px;
+  }
 }
